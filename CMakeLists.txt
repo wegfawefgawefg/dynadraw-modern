@@ -9,7 +9,13 @@ option(DYNADRAW_USE_BUNDLED_SDL "Fetch SDL2 from source when a system package is
 
 add_executable(dynadraw_modern
     src/main.cpp
+    src/app/App.cpp
+    src/cli/Options.cpp
+    src/core/Model.cpp
+    src/io/PostScript.cpp
 )
+
+target_include_directories(dynadraw_modern PRIVATE src)
 
 if (MSVC)
     target_compile_options(dynadraw_modern PRIVATE /W4 /permissive-)
