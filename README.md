@@ -4,6 +4,8 @@
 
 Modern SDL2 desktop port of Paul Haeberli's 1989 `dynadraw` with one dynamics model and live-tunable feel settings.
 
+Original reference: https://www.graficaobscura.com/dyna/
+
 ## Scripts
 
 ```bash
