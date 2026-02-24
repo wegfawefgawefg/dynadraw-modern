@@ -1,5 +1,7 @@
 # dynadraw-modern
 
+![dynadraw screenshot](pic.png)
+
 Modern SDL2 desktop port of Paul Haeberli's 1989 `dynadraw` with one dynamics model and live-tunable feel settings.
 
 ## Scripts
@@ -31,6 +33,12 @@ Pass app args after `--`:
 ./scripts/run.sh -- --size 1280x720 --floating
 ./scripts/run.sh -- --profile pure
 ./scripts/run.sh -- --profile modern
+```
+
+Recommended launch:
+
+```bash
+./scripts/run.sh -- --size 1280x720 --floating --profile pure
 ```
 
 On i3, `--floating` also triggers `i3-msg` (when available) so the window is actually put into floating mode for this app PID.
